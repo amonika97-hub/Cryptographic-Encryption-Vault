@@ -1,0 +1,6 @@
+{
+    "algorithm": "AES-256-GCM",
+    "key_derivation": "PBKDF2-HMAC-SHA256",
+    "iterations": 600000,
+    "salt": "W7ordGCI9JSBpVHfInUfOA=="
+}
